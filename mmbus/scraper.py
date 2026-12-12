@@ -67,11 +67,17 @@ def _parse_card(node, raw, index, content_raw=None):
     operator = operator_match.group(1).strip() if operator_match else None
 
     provider_booking_url = links[0] if links else None
+    provider_trip_id = None
+    if provider_booking_url:
+        provider_trip_id = urlparse(provider_booking_url).path.removeprefix("/main/trip/").split("/")[0]
+        if not provider_trip_id:
+            provider_trip_id = None
     trip_key = provider_booking_url or f"{index}:{content_text}"
     trip_id = hashlib.sha1(trip_key.encode()).hexdigest()[:16]
 
     return {
         "trip_id": trip_id,
+        "provider_trip_id": provider_trip_id,
         "operator": operator,
         "departure_time": departure,
         "arrival": arrival,
@@ -83,9 +89,13 @@ def _parse_card(node, raw, index, content_raw=None):
         "field_confidence": "source-structure-based; verify live values",
     }
 
-async def search_trips(from_city, to_city, travel_date, seats, force_refresh=False):
+async def search_trips(
+    from_city, to_city, travel_date, seats, force_refresh=False,
+    is_foreigner=False, vehicle_type="express",
+):
     params = {"sourceId": from_city, "destId": to_city, "date": travel_date,
-              "numSeats": seats, "isForeigner": "false", "vehicleType": "express"}
+              "numSeats": seats, "isForeigner": str(is_foreigner).lower(),
+              "vehicleType": vehicle_type}
     key = hashlib.sha256(json.dumps(params, sort_keys=True).encode()).hexdigest()
     now = time.time()
     if not force_refresh and key in CACHE:

@@ -21,6 +21,8 @@ async def trips(from_city: str = Query(..., min_length=2, max_length=100),
                 to_city: str = Query(..., min_length=2, max_length=100),
                 date_value: str = Query(..., alias="date"),
                 seats: int = Query(1, ge=1, le=10),
+                is_foreigner: bool = Query(False, alias="foreigner"),
+                vehicle_type: str = Query("express", pattern="^(express|small)$"),
                 refresh: bool = False):
     try:
         travel_date = date.fromisoformat(date_value).isoformat()
@@ -30,6 +32,7 @@ async def trips(from_city: str = Query(..., min_length=2, max_length=100),
         raise HTTPException(422, "from_city and to_city must differ")
     try:
         return await search_trips(from_city.strip(), to_city.strip(),
-                                  travel_date, seats, refresh)
+                                  travel_date, seats, refresh,
+                                  is_foreigner, vehicle_type)
     except Exception as exc:
         raise HTTPException(502, f"Upstream search failed: {type(exc).__name__}")

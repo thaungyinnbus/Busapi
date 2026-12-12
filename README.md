@@ -23,7 +23,7 @@ uvicorn mmbus.api:app --host 127.0.0.1 --port 8787
 
 ## Endpoints
 - `GET /api/health`
-- `GET /api/trips?from_city=Yangon&to_city=Mandalay&date=2026-12-20&seats=1`
+- `GET /api/trips?from_city=Yangon&to_city=Mandalay&date=2026-12-20&seats=1&vehicle_type=express&foreigner=false`
 - Add `&refresh=true` to bypass instance cache.
 - Interactive docs: `/docs`
 

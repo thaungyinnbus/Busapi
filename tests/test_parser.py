@@ -36,5 +36,6 @@ def test_operator_extraction(duration, operator):
 
     assert result["operator"] == operator
     assert result["duration"] == duration
+    assert result["provider_trip_id"] == "3-24687-2-0-1"
     assert result["booking_url"] is None
     assert result["source_links"] == []
