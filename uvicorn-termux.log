@@ -1,0 +1,13 @@
+nohup: ignoring input
+INFO:     Started server process [16820]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8787 (Press CTRL+C to quit)
+INFO:     127.0.0.1:45902 - "GET /api/trips?from_city=Yangon&to_city=Mandalay&date=2026-12-20&seats=1&refresh=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45934 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46028 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46030 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46032 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46034 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46036 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46278 - "GET /api/health HTTP/1.1" 200 OK

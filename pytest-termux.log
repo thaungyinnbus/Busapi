@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform android -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /data/data/com.termux/files/home/projects/mmbus-scraper/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /data/data/com.termux/files/home/projects/mmbus-scraper
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 3 items
+
+tests/test_api.py::test_health PASSED                                    [ 33%]
+tests/test_api.py::test_bad_date PASSED                                  [ 66%]
+tests/test_api.py::test_same_city PASSED                                 [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/starlette/testclient.py:37
+  /data/data/com.termux/files/home/projects/mmbus-scraper/.venv/lib/python3.14/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+  /data/data/com.termux/files/home/projects/mmbus-scraper/.venv/lib/python3.14/site-packages/fastapi/routing.py:233: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+    is_coroutine = asyncio.iscoroutinefunction(dependant.call)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 3 passed, 4 warnings in 1.41s =========================

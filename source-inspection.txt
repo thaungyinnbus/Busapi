@@ -1,0 +1,73 @@
+HTTP: 200
+CONTENT TYPE: text/html; charset=UTF-8
+
+===== SELECTOR COUNTS =====
+
+[class*='trip-card']: 0
+
+[class*='trip-item']: 0
+
+[class*='tripResult']: 0
+
+[class*='trip-result']: 408
+TAG: div
+CLASS: ['d-flex', 'align-items-start', 'mb-2', 'trip-result-filter-option-item']
+ID: None
+TEXT: Any Time 24 Hours
+TAG: div
+CLASS: ['d-flex', 'align-items-start', 'mb-2', 'trip-result-filter-option-item']
+ID: None
+TEXT: Morning Until 12 PM
+TAG: div
+CLASS: ['d-flex', 'align-items-start', 'mb-2', 'trip-result-filter-option-item']
+ID: None
+TEXT: Afternoon 12 PM - 4 PM
+
+.result-item: 0
+
+.trip: 0
+
+===== TRIP LINK ANCESTOR STRUCTURE =====
+TRIP LINKS: 122
+
+LINK: /main/trip/3-24687-2-0-1?isForeigner=false&integrity=54C80C20829815049D0AA9D9CD68A5D657041AC885D42277DDB5074FDC36FAAB
+LEVEL 1: div CLASS: [] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 2: div CLASS: ['align-self-end'] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 3: div CLASS: ['area-action'] ID: None TEXT_LENGTH: 35 TEXT: MMK 70,000 Fee per seat Select Trip
+LEVEL 4: div CLASS: ['trip-result-content'] ID: None TEXT_LENGTH: 263 TEXT: 07:30 AM Morning VIP Yangon-Mandalay-Pyin Oo Lwin Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 05:30 PM (Estimated Arrival) Estimated Duration : 10 Hr Shwe Mandalar Express | Photos Seat Selectable Instant confi
+LEVEL 5: div CLASS: ['card-body'] ID: None TEXT_LENGTH: 263 TEXT: 07:30 AM Morning VIP Yangon-Mandalay-Pyin Oo Lwin Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 05:30 PM (Estimated Arrival) Estimated Duration : 10 Hr Shwe Mandalar Express | Photos Seat Selectable Instant confi
+LEVEL 6: div CLASS: ['card', 'shadow-sm'] ID: None TEXT_LENGTH: 436 TEXT: 07:30 AM Morning VIP Yangon-Mandalay-Pyin Oo Lwin Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 05:30 PM (Estimated Arrival) Estimated Duration : 10 Hr Shwe Mandalar Express | Photos Seat Selectable Instant confi
+
+LINK: /main/trip/18-3858352-536-0-1?isForeigner=false&integrity=EE3DC149D0C502A3C06BC3FEC0CF28780D83135461E7BBC4B4AF085D4E416165
+LEVEL 1: div CLASS: [] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 2: div CLASS: ['align-self-end'] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 3: div CLASS: ['area-action'] ID: None TEXT_LENGTH: 35 TEXT: MMK 65,000 Fee per seat Select Trip
+LEVEL 4: div CLASS: ['trip-result-content'] ID: None TEXT_LENGTH: 262 TEXT: 07:30 AM Morning VIP Yangon-Mandalay-Sagaing Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 06:30 PM (Estimated Arrival) Estimated Duration : 11 Hr Myat Mandalar Tun Express | Photos Seat Selectable Instant confir
+LEVEL 5: div CLASS: ['card-body'] ID: None TEXT_LENGTH: 262 TEXT: 07:30 AM Morning VIP Yangon-Mandalay-Sagaing Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 06:30 PM (Estimated Arrival) Estimated Duration : 11 Hr Myat Mandalar Tun Express | Photos Seat Selectable Instant confir
+LEVEL 6: div CLASS: ['card', 'shadow-sm'] ID: None TEXT_LENGTH: 282 TEXT: 07:30 AM Morning VIP Yangon-Mandalay-Sagaing Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 06:30 PM (Estimated Arrival) Estimated Duration : 11 Hr Myat Mandalar Tun Express | Photos Seat Selectable Instant confir
+
+LINK: /main/trip/21-3852840-659-0-1?isForeigner=false&integrity=9CCBA30176AF97B75F5158EDC10BAC3E4FA0D1626D7975EAE8301ADBA957B07C
+LEVEL 1: div CLASS: [] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 2: div CLASS: ['align-self-end'] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 3: div CLASS: ['area-action'] ID: None TEXT_LENGTH: 35 TEXT: MMK 65,000 Fee per seat Select Trip
+LEVEL 4: div CLASS: ['trip-result-content'] ID: None TEXT_LENGTH: 254 TEXT: 07:30 AM Morning VIP(2+1) Yangon-Mandalay Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 04:30 PM (Estimated Arrival) Estimated Duration : 9 Hr Mandalar Minn Express | Photos Seat Selectable Instant confirmation M
+LEVEL 5: div CLASS: ['card-body'] ID: None TEXT_LENGTH: 254 TEXT: 07:30 AM Morning VIP(2+1) Yangon-Mandalay Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 04:30 PM (Estimated Arrival) Estimated Duration : 9 Hr Mandalar Minn Express | Photos Seat Selectable Instant confirmation M
+LEVEL 6: div CLASS: ['card', 'shadow-sm'] ID: None TEXT_LENGTH: 328 TEXT: 07:30 AM Morning VIP(2+1) Yangon-Mandalay Yangon Dec 20, 07:30 AM (Departs At) Mandalay Dec 20, 04:30 PM (Estimated Arrival) Estimated Duration : 9 Hr Mandalar Minn Express | Photos Seat Selectable Instant confirmation M
+
+LINK: /main/trip/21-3852857-659-0-1?isForeigner=false&integrity=0BA0B9202E9349EF01447FBACF3311A6A5441B74DB1792FD5E24EE948EED1292
+LEVEL 1: div CLASS: [] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 2: div CLASS: ['align-self-end'] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 3: div CLASS: ['area-action'] ID: None TEXT_LENGTH: 35 TEXT: MMK 45,000 Fee per seat Select Trip
+LEVEL 4: div CLASS: ['trip-result-content'] ID: None TEXT_LENGTH: 279 TEXT: 08:00 AM Morning Scania (Business Class) Foot Rest Yangon-Mandalay Yangon Dec 20, 08:00 AM (Departs At) Mandalay Dec 20, 05:00 PM (Estimated Arrival) Estimated Duration : 9 Hr Mandalar Minn Express | Photos Seat Selectab
+LEVEL 5: div CLASS: ['card-body'] ID: None TEXT_LENGTH: 279 TEXT: 08:00 AM Morning Scania (Business Class) Foot Rest Yangon-Mandalay Yangon Dec 20, 08:00 AM (Departs At) Mandalay Dec 20, 05:00 PM (Estimated Arrival) Estimated Duration : 9 Hr Mandalar Minn Express | Photos Seat Selectab
+LEVEL 6: div CLASS: ['card', 'shadow-sm'] ID: None TEXT_LENGTH: 353 TEXT: 08:00 AM Morning Scania (Business Class) Foot Rest Yangon-Mandalay Yangon Dec 20, 08:00 AM (Departs At) Mandalay Dec 20, 05:00 PM (Estimated Arrival) Estimated Duration : 9 Hr Mandalar Minn Express | Photos Seat Selectab
+
+LINK: /main/trip/15-3858693-516-0-1?isForeigner=false&integrity=0959A28D0C3F4431DF41E88999A2356E9F80CC2F460DAC926FC1F340F5C83AB5
+LEVEL 1: div CLASS: [] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 2: div CLASS: ['align-self-end'] ID: None TEXT_LENGTH: 11 TEXT: Select Trip
+LEVEL 3: div CLASS: ['area-action'] ID: None TEXT_LENGTH: 35 TEXT: MMK 40,000 Fee per seat Select Trip
+LEVEL 4: div CLASS: ['trip-result-content'] ID: None TEXT_LENGTH: 267 TEXT: 08:00 AM Morning First Class Yangon-Mandalay Yangon Dec 20, 08:00 AM (Departs At) Mandalay Dec 20, 06:30 PM (Estimated Arrival) Estimated Duration : 10 Hr 30 Min Golden Mandalay Express | Photos Seat Selectable Instant c
+LEVEL 5: div CLASS: ['card-body'] ID: None TEXT_LENGTH: 267 TEXT: 08:00 AM Morning First Class Yangon-Mandalay Yangon Dec 20, 08:00 AM (Departs At) Mandalay Dec 20, 06:30 PM (Estimated Arrival) Estimated Duration : 10 Hr 30 Min Golden Mandalay Express | Photos Seat Selectable Instant c
+LEVEL 6: div CLASS: ['card', 'shadow-sm'] ID: None TEXT_LENGTH: 291 TEXT: 08:00 AM Morning First Class Yangon-Mandalay Yangon Dec 20, 08:00 AM (Departs At) Mandalay Dec 20, 06:30 PM (Estimated Arrival) Estimated Duration : 10 Hr 30 Min Golden Mandalay Express | Photos Seat Selectable Instant c
+
+Saved: source-debug.html
