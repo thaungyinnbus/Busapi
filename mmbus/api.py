@@ -14,7 +14,7 @@ async def root():
 @app.get("/api/health")
 async def health():
     return {"status": "ok", "service": "mmbus-scraper",
-            "source": "https://www.mmbusticket.com"}
+            "source": "MMBusTicket"}
 
 @app.get("/api/trips")
 async def trips(from_city: str = Query(..., min_length=2, max_length=100),

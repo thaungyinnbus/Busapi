@@ -3,7 +3,9 @@ from mmbus.api import app
 client = TestClient(app)
 def test_health():
     r = client.get("/api/health")
-    assert r.status_code == 200 and r.json()["status"] == "ok"
+    assert r.status_code == 200
+    assert r.json()["status"] == "ok"
+    assert r.json()["source"] == "MMBusTicket"
 def test_bad_date():
     r = client.get("/api/trips", params={"from_city":"Yangon","to_city":"Mandalay","date":"bad"})
     assert r.status_code == 422

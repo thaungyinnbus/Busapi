@@ -66,8 +66,8 @@ def _parse_card(node, raw, index, content_raw=None):
     )
     operator = operator_match.group(1).strip() if operator_match else None
 
-    booking_url = links[0] if links else None
-    trip_key = booking_url or f"{index}:{content_text}"
+    provider_booking_url = links[0] if links else None
+    trip_key = provider_booking_url or f"{index}:{content_text}"
     trip_id = hashlib.sha1(trip_key.encode()).hexdigest()[:16]
 
     return {
@@ -77,9 +77,9 @@ def _parse_card(node, raw, index, content_raw=None):
         "arrival": arrival,
         "duration": duration,
         "price_mmk": int(price.replace(",", "")) if price else None,
-        "booking_url": booking_url,
+        "booking_url": None,
         "trip_text": content_text,
-        "source_links": links,
+        "source_links": [],
         "field_confidence": "source-structure-based; verify live values",
     }
 
@@ -148,7 +148,7 @@ async def search_trips(from_city, to_city, travel_date, seats, force_refresh=Fal
     all_text = " ".join(soup.stripped_strings)
     count = re.search(r"(\d+)\s+Trips?\b", all_text, re.I)
     result = {
-        "status": "ok", "source": BASE,
+        "status": "ok", "source": "MMBusTicket",
         "query": {"from_city": from_city, "to_city": to_city,
                   "date": travel_date, "seats": seats},
         "total_trips": len(trips),
